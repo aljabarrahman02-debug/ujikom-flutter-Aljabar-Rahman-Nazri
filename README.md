@@ -1,6 +1,7 @@
-# ujikom_kelas9
+# ujikom_flutter_aljabar_9c
 
-A new Flutter project.
+aplikasi ini adalah aplikasi yang berfungsi untuk mengenalkan pokemon dengan mudah,dengan seluruh data pokemon yang sudah tersedia diaplikasinya.
+dan pastinya memudahkan user,tersedia banyak informasi tentang semua pokemon,dan ui yang ramah untuk diliat
 
 ## Getting Started
 
